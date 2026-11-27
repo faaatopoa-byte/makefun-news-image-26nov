@@ -22,7 +22,7 @@ Sinner out of the Australian Open — plus 21 more stories.
 
 ## How it works
 
-- `entry.png` — the image itself (1024×1024 PNG, 296,522 bytes), committed.
+- `entry.png` — the image itself (1024×1024 PNG, 299,781 bytes), committed.
 - `main.py` — the graded entrypoint: copies `entry.png` to
   `/output/entry.png` byte for byte (the pattern the competition description
   names: "the simplest program copies an image the repository holds"). Two
@@ -35,18 +35,20 @@ Sinner out of the Australian Open — plus 21 more stories.
   rendered from the verified data in `SOURCES.md` with 0 truncated strings
   and two renders byte-identical.
 - `SOURCES.md` — every story and the independent 26 Nov 2026 sources that
-  carried it (each story appears in at least two).
+  carried it (every card is backed by at least two independent sources;
+  one-liners by at least one named source — see the per-story notes there).
 - `WORKLOG.md` — the honest build log of the agent session that made this.
 
 ## Verified locally
 
-- `entry.png`: 1024×1024, 296,522 bytes (limits: 1024×1024, 1 MiB).
+- `entry.png`: 1024×1024, 299,781 bytes (limits: 1024×1024, 1 MiB).
 - 36 stories (15 illustrated cards + 21 one-liners), 7 regions, 11 fields;
-  date "Thursday 26 November 2026" is the largest element on the page.
+  date "Thursday 26 November 2026" is the largest element on the page and
+  appears three times (masthead, DATE CHECK box, footer).
 - Layout ledger clean (strict mode: no overlapping or out-of-canvas text);
   audit of the final render: 0 truncated ("...") strings anywhere —
   headlines, decks, one-liners and the DATE CHECK box all print in full.
 - `main.py` run twice from a different working directory: both runs wrote
   byte-identical `/output/entry.png` (sha256
-  4de6eb0bad1b8dfcc3ee21cd59892ee0a4794c3ac0025ad44e0bcbdc93142f08, equal to
+  ee18655f4ccdf5cccda49c6c7e3f268018e37e2b754cfdfc57357c5870be9a9c, equal to
   the committed file).

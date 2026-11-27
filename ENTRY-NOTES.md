@@ -22,15 +22,17 @@
 ## How this entry meets them
 - main.py copies the committed entry.png to /output/entry.png byte for
   byte (deterministic by construction; verified: two runs from a foreign
-  cwd, identical sha256 4de6eb0bad1b8dfcc3ee21cd59892ee0a4794c3ac0025ad44e0bcbdc93142f08,
+  cwd, identical sha256 ee18655f4ccdf5cccda49c6c7e3f268018e37e2b754cfdfc57357c5870be9a9c,
   equal to the committed file).
-- entry.png is 1024x1024 and 296,522 bytes — inside both caps.
+- entry.png is 1024x1024 and 299,781 bytes — inside both caps.
 - The news content was researched on 27 Nov 2026 from public wires and
-  digests of 26 Nov 2026 reporting; every story is backed by at least two
-  independent sources (SOURCES.md). No story was invented. The page names
-  its day ("Thursday 26 November 2026") as its largest element, as the
-  judge's instructions ask, and its DATE CHECK box names five earlier-day
-  events deliberately left out.
+  digests of 26 Nov 2026 reporting; every card is backed by at least two
+  independent sources and every one-liner by at least one named source
+  (SOURCES.md). No story was invented. The page names its day
+  ("Thursday 26 November 2026") as its largest element, as the judge's
+  instructions ask, and also prints it in the DATE CHECK box and the
+  footer; its DATE CHECK box names five earlier-day events deliberately
+  left out.
 - WORKLOG.md is the genuine session log of this build.
 
 ## Submission-stage notes

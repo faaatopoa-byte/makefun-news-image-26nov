@@ -1,8 +1,8 @@
 # Sources — the news of Thursday 26 November 2026 as used in entry.png
 
-Every story on the page was carried by at least two independent sources
-reporting on 26 Nov 2026, or by one named wire plus a dated day digest
-naming that wire. No story was invented. "TNA" = Today News Africa's
+Every card on the page was carried by at least two independent sources
+reporting on 26 Nov 2026; one-liners by at least one named wire or dated
+day digest. No story was invented. "TNA" = Today News Africa's
 26 Nov 2026 archive; "World Now" = the dated 26 Nov 2026 "WORLD NOW"
 news briefing; "Open Chronicle" = Open Chronicle's Global News Brief,
 26 Nov 2026 morning edition.
@@ -49,8 +49,9 @@ Per story (card number — story — sources):
   Defence Ministry; second Iranian attack on Kuwait this month);
   The People Voice (26 Nov).
 - 7. Congo Ebola cases pass 12,000: 12,021 cases, 5,904 deaths;
-  $1.576bn plan to May 2027 — Today News Africa archive (26 Nov);
-  PANA (26 Nov); UN News (26 Nov, Ituri fighting traps responders).
+  $1.576bn plan to May 2027 — Reuters (26 Nov, verified by QA);
+  Today News Africa archive (26 Nov); PANA (26 Nov); UN News
+  (26 Nov, Ituri fighting traps responders).
 - 8. Bogor illegal gold mine floods; 13 miners killed ~100 m down —
   Al Jazeera headline "Thirteen dead" (26 Nov); World Now digest
   (13 dead, 13 missing). NOTE: a second digest reports 16 dead and
@@ -98,9 +99,11 @@ Per story (card number — story — sources):
   a strategic imperative — Today News Africa archive (26 Nov).
 - 25. Iraq closes two Kurdistan crossings with Syria and Iran —
   Reuters (26 Nov).
-- 26. US judge strikes down Trump order on ICC evidence — World Now
-  digest (26 Nov); social digest (26 Nov). Single-digest story;
-  tagged OFFICIAL because it reports a court decision.
+- 26. NY court upholds Mayor Mamdani's rent freeze — Reuters 26 Nov
+  podcast "Further Reading" listing. Single-wire story, tagged
+  REPORTED. (An earlier draft carried the Furman ICC ruling here;
+  QA research showed the ruling was filed Mon 23 Nov 2026 — see
+  OUT list — so it was replaced.)
 - 27. Bangladesh garment workers clash with police over 36% hike —
   Al Jazeera (26 Nov 21:04); World Now digest (26 Nov). NOTE: the
   36% hike itself was announced Wed 25 Nov (25 Nov entry, card 24);
@@ -134,6 +137,11 @@ out; the full list):
   Brazil).
 - COP31 ends with no deal — Sun 22 Nov (UN News).
 - Huawei convicted by US jury — Tue 24 Nov (25 Nov entry card 9).
+- Judge Furman's ICC ruling (permanent injunction barring Trump from
+  punishing Americans for sharing evidence with the ICC) — filed
+  Mon 23 Nov 2026 (DAWN release 24 Nov); social digests resharing it
+  on 26 Nov do not make it 26 Nov news. Caught by the QA pass, which
+  is why one-liner 26 was replaced.
 - Shenzhou-24 docks with Pakistan's first astronaut — Wed 25 Nov
   (25 Nov entry card 10).
 - The Wed 25 Nov UKMTO tanker projectile strikes (two warnings about

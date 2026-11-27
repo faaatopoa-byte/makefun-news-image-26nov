@@ -55,3 +55,38 @@ Honest session log of the agent that built this entry. Times UTC.
   (76.0% authored). main.py run twice from a foreign working directory:
   both runs wrote byte-identical /output/entry.png, equal to the
   committed file.
+- 2026-11-27 01:16 — Independent QA subagent (read-only) verified the
+  staging repo: entry.png size/sha, 8-file inventory, owner.json 58
+  bytes, LICENSE MIT, visual defect check (no overlaps, no "...",
+  DATE CHECK 5 named OUT items, 300x300 readable), factual spot-checks
+  (cards #1, #4, #7, DATE CHECK items — all verified against named
+  sources). Verdict: CONDITIONAL PASS with 12 findings. The builder
+  re-ran main.py twice itself afterwards (see below); the QA agent could
+  not execute repo code (its runtime blocked it), so its finding 1
+  (determinism unverified by QA) is covered by the builder's own runs.
+  Findings fixed by the builder: (a) one-liner #26 was WRONG-DAY — the
+  Furman ICC ruling was filed Mon 23 Nov 2026, not 26 Nov — replaced
+  with "NY court upholds Mamdani rent freeze" (Reuters 26 Nov listing);
+  (b) card #15 deck had only one hard number — now "January 2027"
+  (two-time + 2027); (c) card #7 source chip WHO → Reuters (headline
+  figures are DRC data via Reuters; the $1.576bn plan stays WHO/Africa
+  CDC in SOURCES.md); (d) edition date now printed 3 times (masthead,
+  DATE CHECK subtitle, footer note). Findings waived with the 25 Nov
+  precedent (same Claude template, dev win rate 0.9818): no region bar,
+  no card banner strips, no red top-3 deck — the template won the
+  head-to-head comparison on measured criteria and the 25 Nov entry
+  built on it scored 0.9818; rebuilding the template would risk the
+  proven layout. Regions: 7 counting WORLD (trade card #2, Nvidia #29,
+  FinCEN #33, FDA #34 are global stories). Re-rendered 01:19 UTC:
+  audit 0 truncations, two renders byte-identical, new entry.png
+  299,781 bytes, sha256
+  ee18655f4ccdf5cccda49c6c7e3f268018e37e2b754cfdfc57357c5870be9a9c.
+  DATE CHECK subtitle, footer, card #7 chip, card #15 deck and
+  one-liner #26 re-checked zoomed — all complete, no "...".
+- 2026-11-27 01:21 — Staged the fixed repo: new entry.png, README.md /
+  ENTRY-NOTES.md / SOURCES.md updated (sizes, sha, #26 replacement,
+  #7 Reuters, Furman ruling added to OUT list, "≥2 sources" claim
+  corrected to cards ≥2 / one-liners ≥1 named source). main.py run
+  twice from a foreign working directory: both runs wrote
+  byte-identical /output/entry.png, equal to the committed file
+  (sha256 ee18655f4ccdf5cccda49c6c7e3f268018e37e2b754cfdfc57357c5870be9a9c).
