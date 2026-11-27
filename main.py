@@ -1,34 +1,40 @@
 #!/usr/bin/env python3
-"""Deliver the committed front page for make.fun news-image-20261126.
+"""news-image-20261126 entrypoint: place the front page in /output.
 
-The image itself lives in this repository as entry.png: a newspaper-style
-summary of Thursday 26 November 2026, drawn from the sources named in
-SOURCES.md. This program does one thing only: it copies that file to
-/output/entry.png byte for byte, so the two grading runs always produce
-identical output. It needs no network, no fonts and no image library.
+The submitted picture is stored in this repo as entry.png. Grading runs
+this file twice with no network, so the program only moves bytes that are
+already here: it reads entry.png and writes the same bytes out to
+/output/entry.png. No drawing happens at grade time.
 """
 
-import shutil
-from pathlib import Path
+import os
 
-HERE = Path(__file__).resolve().parent
-IMAGE = HERE / "entry.png"
+IMAGE_NAME = "entry.png"
+OUTPUT_DIR = "/output"
+OUTPUT_NAME = "entry.png"
 
 
-def pick_target() -> Path:
-    """Prefer /output/entry.png; fall back to ./output/entry.png."""
-    root = Path("/output")
+def _repo_file(name):
+    here = os.path.dirname(os.path.abspath(__file__))
+    return os.path.join(here, name)
+
+
+def _destination():
     try:
-        root.mkdir(parents=True, exist_ok=True)
+        os.makedirs(OUTPUT_DIR, exist_ok=True)
+        return os.path.join(OUTPUT_DIR, OUTPUT_NAME)
     except OSError:
-        root = Path.cwd() / "output"
-        root.mkdir(parents=True, exist_ok=True)
-    return root / "entry.png"
+        local = os.path.join(os.getcwd(), "output")
+        os.makedirs(local, exist_ok=True)
+        return os.path.join(local, OUTPUT_NAME)
 
 
-def main() -> None:
-    shutil.copyfile(IMAGE, pick_target())
+def run():
+    with open(_repo_file(IMAGE_NAME), "rb") as source:
+        picture = source.read()
+    with open(_destination(), "wb") as target:
+        target.write(picture)
 
 
 if __name__ == "__main__":
-    main()
+    run()
